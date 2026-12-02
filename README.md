@@ -14,7 +14,7 @@ memeriksa dan mengulang uji yang sama.
 | Folder | Artikel | Isi |
 | --- | --- | --- |
 | `transkrip-audio/` | [Transkrip Audio Bahasa Indonesia Gratis: Uji faster-whisper](https://aipraktislab.blogspot.com/2026/12/transkrip-audio-bahasa-indonesia-gratis-faster-whisper.html) | Data hasil transkrip vo.mp3 Hujan Ikan (1.012 kata naskah, 1.000 kata hasil, 110 segmen, kemiripan 85,2%) |
-| `foto-produk/` | [Foto Produk Bagus Pakai AI Gratis: Kami Uji 3 Tool](https://aipraktislab.blogspot.com/2026/12/foto-produk-bagus-pakai-ai-tanpa-fotografer.html) | Data hasil uji rembg (foto utuh vs crop) |
+| `foto-produk/` | [Foto Produk Bagus Pakai AI Gratis: Kami Uji 3 Tool](https://aipraktislab.blogspot.com/2026/12/foto-produk-bagus-pakai-ai-gratis.html) | Data hasil uji rembg (foto utuh vs crop) |
 | `balas-chat-pelanggan/` | [DeepSeek vs GLM vs MiniMax: Balas Chat Pelanggan Toko](https://aipraktislab.blogspot.com/2026/12/deepseek-vs-glm-vs-minimax-balas-chat-pelanggan.html) | Script uji, script penilaian, dan 15 balasan lengkap + waktu, token, dan skor |
 
 ## Cara mengulang uji
